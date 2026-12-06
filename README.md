@@ -4,17 +4,17 @@
 [![Rank](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/Auuuaa/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574-entry/rank.svg?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)](https://make.fun/c/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
 [![Reward](https://make.fun/badge/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574/Auuuaa/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574-entry/reward.svg?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)](https://make.fun/c/u-quick-wren-74-4139-what-you-d-do-with-your-last-100-cdc04574)
 
-Entry for the make.fun bounty **"What You'd Do With Your Last $100"** — one line, at most 280 characters, saying exactly what the last $100 is spent on and why.
+An entry for the make.fun bounty **"What You'd Do With Your Last $100"**: a single line, no longer than 280 characters, that spends the last $100 and explains why.
 
 ## The entry
 
-> I'd spend $60 taking my mum out for the dinner I kept promising her, $25 on new shoes so my feet stop hurting on the walk to work, and the last $15 on a lottery ticket — because if this is truly my last $100, I'm allowed one last dream.
+> $50 to pay off the overdue electric bill so the lights stay on, $30 on groceries my fridge has been missing for weeks, and the last $20 on a cheap second-hand bike so I can stop paying for the bus — because the last $100 should buy breathing room, not one night of fun.
 
-236 characters. Concrete amounts, a real moment, and one honest confession at the end.
+269 characters. Real amounts, a concrete week of relief, and one honest reason at the end.
 
-## How it works
+## How it runs
 
-`main.ts` (Node 22) writes the single line deterministically to `/output/entry.txt` and nothing else. It refuses to run if the line is empty or longer than 280 characters.
+`main.ts` (Node 22) deterministically writes that one line to `/output/entry.txt` and nothing else. It exits non-zero if the line is empty or over 280 characters.
 
 ```sh
 node main.ts
